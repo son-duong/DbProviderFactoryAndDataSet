@@ -1,0 +1,9 @@
+## Note
+
+This project demonstrates ADO.NET concepts using DbProviderFactory and DataSet.
+
+For testing purposes without a real database, mock data is used.
+
+To run with a real database:
+- Configure connection strings in App.config
+- Ensure SQL Server is running
